@@ -1,0 +1,104 @@
+*{
+    font-family: 'Comic Sans MS';
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    margin: 10px 50px;
+}
+
+nav {
+    position: relative;
+    padding: 20px;
+    text-align: center;
+}
+
+
+#username {
+    position: absolute;
+    top: 10px;
+    right: 30px;
+    padding: 15px;
+    background-color: rgb(178, 250, 226);
+    color: blue;
+    border-radius: 10px;
+}
+
+#username:hover {
+    color: darkblue;
+}
+
+#logo {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 35px;
+    color: darkblue;
+}
+
+#menu > section{
+    display: inline-block;
+    color: gray;
+    margin: 0px 15px; 
+}
+
+#menu > section:hover {
+    color: black;
+}
+
+.hero {
+    margin: 70px 50px;
+    width: 85vw;
+    height: 70vh;
+}
+
+.hero > div {
+    display: inline-block;
+    width: 40vw;
+    height: 70vh;
+    vertical-align: middle;
+}
+
+#left {
+    overflow: auto;
+}
+
+#left > h1 {
+    font-size: 60px;
+    color: darkslategrey;
+}
+
+#left > h1 > span {
+    color: rgb(0, 153, 255);
+}
+
+#left > p {
+    color: lightslategray;
+    font-size: 25px;
+}
+
+#book {
+    padding:20px 45px;
+    background:#3093f7;
+    border:none;
+    border-radius:10px;
+    color:white;
+    margin: 30px 0;
+    font-size: 20px;
+}
+
+#left button:hover {
+    color: chartreuse;
+    transition: 0.2s;
+}
+
+#right {
+    text-align: right;
+    overflow: auto;
+}
+
+#right > img {
+    width: 500px;
+}
